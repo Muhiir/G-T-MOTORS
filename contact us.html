@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="bootstrap.css">
+
+  <style>
+    body {
+      background: linear-gradient(90deg, #003366, #0066cc);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    h1{
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    p{
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #003366, #0066cc);
+    }
+
+    .nav-link {
+      color: #f0f0f0 !important;
+      margin: 0 8px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: #ffcc00 !important;
+      transform: scale(1.05);
+    }
+
+    /* Image Section */
+    .img_1 {
+      position: relative;
+      text-align: center;
+      margin: 40px auto;
+      width: 100%;
+      border: 4px solid white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .img_1 img {
+      width: 100%;
+      height: 550px;
+      border-radius: 20px;
+      opacity: 1;
+      transition: 0.5s;
+    }
+
+    .img_1 h1 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 4rem;
+      font-weight: 1000;
+      text-shadow: 20px 20px 20px rgba(0, 0, 0, 0.8);
+    }
+
+    /* Form Section */
+    .contact-form {
+      width: 80%;
+      margin: 50px auto;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      padding: 10px;
+      margin: 10px 0;
+      outline: none;
+    }
+
+    .contact-form textarea {
+      resize: none;
+    }
+
+    .contact-form button {
+      background-color: #ffcc00;
+      border: none;
+      color: #003366;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #003366;
+      color: white;
+    }
+
+    .sm_g{
+      width: 80%;
+      margin: 50px auto;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="#">G&T MOTORS</a>
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+           <li class="nav-item"><a class="nav-link text-white" href="mocom.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active text-white" href="product.html">Products</a></li>
+           <li class="nav-item"><a class="nav-link text-white" href="about us.html">About Us</a></li>
+           <li class="nav-item"><a class="nav-link text-white" href="contact us.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- NAVBAR END -->
+
+  <!-- Contact Image Section -->
+  <div class="img_1">
+    <h1>Contact Us</h1>
+    <img src="https://news.dupontregistry.com/wp-content/uploads/2023/01/05-BUGATTI_Jean_LaVoitureNoire.jpg" alt="Contact Banner">
+  </div>
+
+ <!-- Small Message Section -->
+<div class="container my-5">
+  <div class="row d-flex align-items-center">
+    <div class="col-md-6">
+      <h2>
+        We are always ready <br>
+        to help you and answer your <br> 
+        questions
+      </h2>
+
+      <p class="mt-3">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos, quia?
+      </p>
+
+      <div class="d-flex justify-content-start align-items-center gap-3 flex-wrap mt-4">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/2347080879230" 
+          target="_blank" 
+          class="btn btn-success d-flex align-items-center justify-content-center"
+          style="gap: 8px; border-radius: 50px; padding: 10px 20px;">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" 
+              alt="WhatsApp" width="25" height="25">
+          <span>WhatsApp</span>
+        </a>
+
+        <!-- Gmail -->
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=muhaabdulaziz2@gmail.com" 
+          target="_blank" 
+          class="btn btn-danger d-flex align-items-center justify-content-center"
+          style="gap: 8px; border-radius: 50px; padding: 10px 20px;">
+          <img src="https://cdn-icons-png.flaticon.com/512/281/281769.png" 
+              alt="Gmail" width="25" height="25">
+          <span>Email</span>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/g_t_motor/?__pwa=1" 
+          target="_blank" 
+          class="d-flex align-items-center justify-content-center"
+          style="gap: 8px; background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); border-radius: 50px; padding: 10px 20px; color: white; text-decoration: none;">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" 
+              alt="Instagram" width="25" height="25">
+          <span>@g_t_motor</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Contact Form Section -->
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="p-4 shadow rounded bg-light">
+        <h3 class="mb-4 text-center">Send Us a Message</h3>
+        <form action="https://formspree.io/f/xgvpjnkn" method="POST" class="row">
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email Address" required>
+          </div>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Phone Number" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Your Message:</label>
+            <textarea id="message" class="form-control" rows="6" placeholder="Type your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="bootstrap.js"></script>
+</body>
+</html>

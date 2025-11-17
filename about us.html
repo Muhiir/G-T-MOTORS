@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | ALI MOTORS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="bootstrap.css">
+
+  <style>
+    body {
+      background-color: #F8F9FA;
+      color: #212529;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      color: #003366;
+      /* Changed from #0D6EFD */
+      font-weight: 700;
+    }
+
+    hr {
+      border: none;
+      border-top: 2px solid #003366;
+      /* Changed from #0D6EFD */
+      width: 70%;
+      margin: 2rem auto;
+    }
+
+    .section-box {
+      background-color: white;
+      border: 2px solid #e0e0e0;
+      border-radius: 15px;
+      padding: 2rem;
+      transition: 0.2ms ease-in-out;
+    }
+
+    .section-box:hover {
+      box-shadow: 0 0 20px rgba(0, 51, 102, 0.2);
+      /* Updated color tone */
+      transform: translateY(-3px);
+    }
+
+    .footer {
+      background-color: #003366;
+      color: white;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .footer p {
+      margin: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #003366;
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .nav-link {
+      color: #f0f0f0 !important;
+      margin: 0 2px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: #ffcc00 !important;
+      transform: scale(1.05);
+    }
+
+    .map {
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Image Section */
+    .img_1 {
+      position: relative;
+      text-align: center;
+      margin: 40px auto;
+      width: 100%;
+      border: 4px solid white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .img_1 img {
+      width: 100%;
+      height: 450px;
+      border-radius: 20px;
+      opacity: 1;
+      transition: 0.5s;
+    }
+
+    .img_1 h1 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 4rem;
+      font-weight: 1000;
+      text-shadow: 20px 20px 20px rgba(0, 0, 0, 0.8);
+    }
+
+    .container_3 {
+      width: 50%;
+      display: flex;
+      justify-content: end;
+    }
+
+    .team-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .team-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Call to action */
+    .container_4 {
+      background-color: #003366;
+      color: #ffcc00 !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="#">G&T MOTORS</a>
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link text-white" href="mocom.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active text-white" href="product.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="about us.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="contact us.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- NAVBAR END -->
+
+  <!-- Contact Image Section -->
+  <div class="img_1">
+    <h1>About Us</h1>
+    <p class="lead mb-0">Building trust and excellence on every drive since 2020.</p>
+    <img
+      src="https://www.carpro.com/hs-fs/hubfs/2023-Chevrolet-Corvette-Z06-credit-chevrolet.jpeg?width=1020&name=2023-Chevrolet-Corvette-Z06-credit-chevrolet.jpeg"
+      alt="Contact Banner">
+  </div>
+
+  <!-- INTRODUCTION -->
+  <div class="container my-5">
+    <div class="section-box">
+      <h3 class="text-center mb-4">Who We Are</h3>
+      <p class="fs-5 text-center px-md-5">
+        At <strong>G&T MOTORS</strong>, we’re more than just a dealership we’re your trusted automotive partner.
+        Since our founding, our mission has been to provide customers with reliable cars, honest service, and a seamless
+        buying experience.
+        Whether you’re purchasing, renting, or maintaining your car, we treat every client as family.
+      </p>
+    </div>
+  </div>
+
+  <!-- SERVICES SECTION -->
+  <div class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="section-box bg-light">
+          <h4 style="color:#003366;">What We Offer</h4>
+          <ul class="fs-5 mt-3">
+            <li>Car Sales</li>
+            <li>Car Rentals</li>
+            <li>Auto Repairs & Maintenance</li>
+            <li>Detailing & Customization</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="section-box" style="background-color:#003366; color:white;">
+          <h3 class="text-light">Why Choose Us</h3>
+          <ul class="fs-5 mt-3">
+            <li>Experienced & Certified Mechanics</li>
+            <li>Transparent Pricing</li>
+            <li>24/7 Customer Support</li>
+            <li>100% Satisfaction Guarantee</li>
+            <li>Easy Online Booking & Financing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEAM SECTION -->
+  <div class="container my-5">
+    <div class="section-box text-center">
+      <h3 class="mb-4">Meet the Team</h3>
+      <p class="fs-5 px-md-5">
+        Our team is made up of passionate automotive professionals dedicated to ensuring your satisfaction.
+        From our friendly sales experts to our skilled technicians, we share one goal keeping you on the road safely
+        and confidently.
+      </p>
+    </div>
+  </div>
+
+  <!-- 🌟 TEAM SECTION -->
+  <section class="team-section py-5 bg-white">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4 text-uppercase" style="color: grey;">Our Team</h2>
+      <p class="text-muted mb-5">Meet the dedicated professionals behind <strong>G&T MOTORS</strong></p>
+
+      <div class="row justify-content-center g-4">
+
+        <!-- Team Member 1 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-3 shadow-lg rounded-4 h-100 team-card">
+            <img src="img/836.jpg" class="card-img-top rounded-top-4" alt="CEO"
+              style="height: 350px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title text-dark fw-semibold mb-1">Ali Mustapha</h5>
+              <p class="text-secondary mb-2">Founder & CEO</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-lg rounded-4 h-100 team-card">
+            <img src="img/836.jpg" class="card-img-top rounded-top-4" alt="Sales Manager"
+              style="height: 350px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title text-dark fw-semibold mb-1">Fatimah Bello</h5>
+              <p class="text-secondary mb-2">Sales Manager</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team Member 3 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-lg rounded-4 h-100 team-card">
+            <img src="img/836.jpg" class="card-img-top rounded-top-4" alt="Chief Mechanic"
+              style="height: 350px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title text-dark fw-semibold mb-1">Aminu Yusuf</h5>
+              <p class="text-secondary mb-2">Chief Mechanic</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <div id="testimonials" class="carousel slide my-5" data-bs-ride="carousel">
+    <div class="carousel-inner text-center">
+      <div class="carousel-item active">
+        <p class="lead">“G&T MOTORS helped me find my dream car at the best price!”</p>
+        <h6>- Ahmed Yusuf</h6>
+      </div>
+      <div class="carousel-item">
+        <p class="lead">“Fantastic customer service honest, fast, and reliable.”</p>
+        <h6>- Sarah Bello</h6>
+      </div>
+      <div class="carousel-item">
+        <p class="lead">“Best dealership experience in Nigeria!”</p>
+        <h6>- Musa Ibrahim</h6>
+      </div>
+      <div class="carousel-item">
+        <p class="lead">“Best dealership experience in Nigeria!”</p>
+        <h6>- Abdul Kabir</h6>
+      </div>
+      <div class="carousel-item">
+        <p class="lead">“Best dealership experience in Nigeria!”</p>
+        <h6>- Steve John</h6>
+      </div>
+      <div class="carousel-item">
+        <p class="lead">“Best dealership experience in Nigeria!”</p>
+        <h6>- Mustapha Kudus</h6>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS & IMPACT -->
+  <div class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="section-box border-primary">
+          <h4 style="color:#003366;">Our Achievements</h4>
+          <ul class="fs-5 mt-3">
+            <li>Over 1000+ Satisfied Customers</li>
+            <li>5+ Years of Trusted Service</li>
+            <li>Partnerships with Leading Auto Brands</li>
+            <li>Featured in AutoWeekly 2024: “Top Local Dealership”</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="section-box bg-dark text-white">
+          <h4 style="color: #ffcc00 !important ;">Community & Social Impact</h4>
+          <p class="fs-5 mt-3">
+            We believe in giving back to the community that drives us forward.
+            From sponsoring local youth programs to offering free vehicle safety workshops, we’re committed to making a
+            positive difference beyond the road.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAP -->
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d154688.91074867116!2d7.361027565259368!3d9.056181719922607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0b000fbe24d5%3A0xab774207e3967ee4!2sG%26T%20Motors%20Nig!5e0!3m2!1sen!2sng!4v1763389120080!5m2!1sen!2sng"
+    width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <!-- CALL TO ACTION -->
+  <div class="container_4 text-center">
+    <div class="text-white">
+      <h3 style="color: grey !important;">Ready to Hit the Road?</h3>
+      <p class="lead mt-3 mb-4">
+        Visit us today or schedule a test drive online your perfect car is waiting.
+      </p>
+      <a href="product.html" class="btn btn-light btn-lg fw-semibold px-4">Explore Cars</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="fs-5 mb-2">© 2025 G&T MOTORS. All Rights Reserved.</p>
+      <small class="text-light opacity-75">Driven by quality. Powered by trust.</small>
+    </div>
+  </footer>
+
+  <script src="bootstrap.js"></script>
+</body>
+
+</html>
